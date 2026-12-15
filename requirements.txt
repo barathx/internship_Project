@@ -1,0 +1,25 @@
+# PyTorch CUDA 12.1 wheel index for NVIDIA GPU acceleration
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# Deep Learning & YOLO26 / ByteTrack
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+ultralytics>=8.4.21,<8.5.0
+lap>=0.5.12
+
+# Computer Vision & Numerics (OpenCV >=4.10 supports NumPy 2.x)
+opencv-python>=4.10.0.84,<4.12.0
+numpy>=1.26.4,<2.3.0
+pillow>=10.4.0
+
+# Data Analytics & Forecasting
+pandas>=2.2.3,<2.4.0
+scipy>=1.13.1,<1.17.0
+
+# Dashboard & Visualization
+streamlit>=1.41.0,<1.56.0
+plotly>=5.24.0,<6.1.0
+
+# Configuration & Testing
+pyyaml>=6.0.2
+pytest>=8.3.0

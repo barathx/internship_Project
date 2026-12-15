@@ -1,0 +1,865 @@
+{
+  "image_detection": {
+    "evaluation_type": "Real-World Ground-Truth Measurement",
+    "gt_path": "C:\\Users\\rblov\\OneDrive\\Desktop\\internship project\\data\\evaluation\\image_ground_truth.json",
+    "iou_threshold": 0.5,
+    "matching_method": "Maximum-weight 1-to-1 bipartite matching (Hungarian / linear_sum_assignment)",
+    "image_count": 6,
+    "default_threshold_results": {
+      "confidence_threshold": 0.35,
+      "tp": 11,
+      "fp": 0,
+      "fn": 1,
+      "micro_precision": 1.0,
+      "micro_recall": 0.9167,
+      "micro_f1": 0.9565,
+      "macro_precision": 1.0,
+      "macro_recall": 0.96,
+      "macro_f1": 0.9778,
+      "mean_matched_iou": 0.883,
+      "negative_image_fps": 0,
+      "per_class": [
+        {
+          "class": "bird",
+          "support": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "mean_iou": 0.8909
+        },
+        {
+          "class": "cat",
+          "support": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "mean_iou": 0.8472
+        },
+        {
+          "class": "dog",
+          "support": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "mean_iou": 0.9798
+        },
+        {
+          "class": "horse",
+          "support": 5,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1_score": 0.8889,
+          "mean_iou": 0.8347
+        },
+        {
+          "class": "cow",
+          "support": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "mean_iou": 0.9807
+        }
+      ],
+      "per_image": [
+        {
+          "image_path": "data/images/dog_sample.jpg",
+          "gt_count": 1,
+          "pred_count": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "mean_matched_iou": 0.9798
+        },
+        {
+          "image_path": "data/images/cats_sample.jpg",
+          "gt_count": 2,
+          "pred_count": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "mean_matched_iou": 0.9686
+        },
+        {
+          "image_path": "data/images/cat_bird_sample.jpg",
+          "gt_count": 2,
+          "pred_count": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "mean_matched_iou": 0.7477
+        },
+        {
+          "image_path": "data/images/horses_sample.jpg",
+          "gt_count": 5,
+          "pred_count": 4,
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "mean_matched_iou": 0.8347
+        },
+        {
+          "image_path": "data/images/no_animals.jpg",
+          "gt_count": 0,
+          "pred_count": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "mean_matched_iou": null
+        },
+        {
+          "image_path": "data/evaluation/images/cows_eval.jpg",
+          "gt_count": 2,
+          "pred_count": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "mean_matched_iou": 0.9807
+        }
+      ]
+    },
+    "confidence_sweep": [
+      {
+        "confidence_threshold": 0.2,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "mean_matched_iou": 0.8728,
+        "negative_image_fps": 0
+      },
+      {
+        "confidence_threshold": 0.25,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "mean_matched_iou": 0.8728,
+        "negative_image_fps": 0
+      },
+      {
+        "confidence_threshold": 0.35,
+        "tp": 11,
+        "fp": 0,
+        "fn": 1,
+        "micro_precision": 1.0,
+        "micro_recall": 0.9167,
+        "micro_f1": 0.9565,
+        "macro_precision": 1.0,
+        "macro_recall": 0.96,
+        "macro_f1": 0.9778,
+        "mean_matched_iou": 0.883,
+        "negative_image_fps": 0
+      },
+      {
+        "confidence_threshold": 0.5,
+        "tp": 10,
+        "fp": 0,
+        "fn": 2,
+        "micro_precision": 1.0,
+        "micro_recall": 0.8333,
+        "micro_f1": 0.9091,
+        "macro_precision": 0.8,
+        "macro_recall": 0.76,
+        "macro_f1": 0.7778,
+        "mean_matched_iou": 0.8822,
+        "negative_image_fps": 0
+      },
+      {
+        "confidence_threshold": 0.65,
+        "tp": 9,
+        "fp": 0,
+        "fn": 3,
+        "micro_precision": 1.0,
+        "micro_recall": 0.75,
+        "micro_f1": 0.8571,
+        "macro_precision": 0.8,
+        "macro_recall": 0.72,
+        "macro_f1": 0.75,
+        "mean_matched_iou": 0.8909,
+        "negative_image_fps": 0
+      },
+      {
+        "confidence_threshold": 0.75,
+        "tp": 8,
+        "fp": 0,
+        "fn": 4,
+        "micro_precision": 1.0,
+        "micro_recall": 0.6667,
+        "micro_f1": 0.8,
+        "macro_precision": 0.8,
+        "macro_recall": 0.6533,
+        "macro_f1": 0.71,
+        "mean_matched_iou": 0.9267,
+        "negative_image_fps": 0
+      }
+    ]
+  },
+  "video_and_zones": {
+    "evaluation_type": "Real-World Video & Zone Evaluation",
+    "tracking_videos": [
+      {
+        "video_id": "multi_animals_sample",
+        "scenario": "Multiple animal classes across dual zones",
+        "processed_frames": 45,
+        "source_fps": 15.0,
+        "processing_fps": 14.86,
+        "realtime_speedup": 0.99,
+        "unique_track_ids_observed": 5,
+        "total_detection_rows": 141,
+        "full_video_unassigned_id_rows": 0,
+        "annotated_keyframes": 5,
+        "standard_metrics": {
+          "total_gt_objects": 15,
+          "tp": 15,
+          "fp": 1,
+          "fn_missed": 0,
+          "id_switches": 2,
+          "mota": 0.8,
+          "idf1": 0.9032,
+          "idp": 0.875,
+          "idr": 0.9333
+        },
+        "custom_metrics": {
+          "track_id_consistency_pct": 93.33,
+          "unassigned_track_id_detections": 0,
+          "distinct_gt_ids": 3
+        }
+      },
+      {
+        "video_id": "cat_laser_reentry",
+        "scenario": "Single cat entering right target zone, leaving >30 frames, and re-entering",
+        "processed_frames": 210,
+        "source_fps": 14.98,
+        "processing_fps": 32.78,
+        "realtime_speedup": 2.19,
+        "unique_track_ids_observed": 1,
+        "total_detection_rows": 209,
+        "full_video_unassigned_id_rows": 0,
+        "annotated_keyframes": 11,
+        "standard_metrics": {
+          "total_gt_objects": 11,
+          "tp": 11,
+          "fp": 0,
+          "fn_missed": 0,
+          "id_switches": 0,
+          "mota": 1.0,
+          "idf1": 1.0,
+          "idp": 1.0,
+          "idr": 1.0
+        },
+        "custom_metrics": {
+          "track_id_consistency_pct": 100.0,
+          "unassigned_track_id_detections": 0,
+          "distinct_gt_ids": 1
+        }
+      },
+      {
+        "video_id": "two_cats_crossing",
+        "scenario": "Two cats crossing paths with close interaction and partial occlusion",
+        "processed_frames": 220,
+        "source_fps": 17.54,
+        "processing_fps": 38.28,
+        "realtime_speedup": 2.18,
+        "unique_track_ids_observed": 5,
+        "total_detection_rows": 112,
+        "full_video_unassigned_id_rows": 0,
+        "annotated_keyframes": 12,
+        "standard_metrics": {
+          "total_gt_objects": 24,
+          "tp": 4,
+          "fp": 2,
+          "fn_missed": 20,
+          "id_switches": 1,
+          "mota": 0.0417,
+          "idf1": 0.2,
+          "idp": 0.5,
+          "idr": 0.125
+        },
+        "custom_metrics": {
+          "track_id_consistency_pct": 12.5,
+          "unassigned_track_id_detections": 0,
+          "distinct_gt_ids": 2
+        }
+      },
+      {
+        "video_id": "no_animals_sample",
+        "scenario": "Negative control video with 0 target animals",
+        "processed_frames": 30,
+        "source_fps": 15.0,
+        "processing_fps": 18.2,
+        "realtime_speedup": 1.21,
+        "unique_track_ids_observed": 0,
+        "total_detection_rows": 0,
+        "full_video_unassigned_id_rows": 0,
+        "annotated_keyframes": 3,
+        "standard_metrics": {
+          "total_gt_objects": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn_missed": 0,
+          "id_switches": 0,
+          "mota": null,
+          "idf1": null,
+          "idp": null,
+          "idr": null
+        },
+        "custom_metrics": {
+          "track_id_consistency_pct": null,
+          "unassigned_track_id_detections": 0,
+          "distinct_gt_ids": 0
+        }
+      }
+    ],
+    "zone_counting_videos": [
+      {
+        "video_id": "multi_animals_sample",
+        "scenario": "Multiple animal classes across dual zones",
+        "zones_config": "config/zones.json",
+        "actual_appearances": 3,
+        "predicted_appearances": 3,
+        "count_error": 0,
+        "abs_count_error": 0,
+        "duplicate_counting_errors": 0,
+        "missed_appearances": 0,
+        "processing_fps": 22.29,
+        "breakdown": [
+          {
+            "zone_id": "zone_left",
+            "class": "dog",
+            "actual": 1,
+            "predicted": 1,
+            "diff": 0
+          },
+          {
+            "zone_id": "zone_right",
+            "class": "cat",
+            "actual": 2,
+            "predicted": 2,
+            "diff": 0
+          }
+        ],
+        "predicted_events": [
+          {
+            "zone_id": "zone_right",
+            "class": "cat",
+            "track_id": 1,
+            "frame": 1,
+            "timestamp": "00:00:00.000",
+            "confidence": 0.835
+          },
+          {
+            "zone_id": "zone_left",
+            "class": "dog",
+            "track_id": 2,
+            "frame": 1,
+            "timestamp": "00:00:00.000",
+            "confidence": 0.668
+          },
+          {
+            "zone_id": "zone_right",
+            "class": "cat",
+            "track_id": 3,
+            "frame": 1,
+            "timestamp": "00:00:00.000",
+            "confidence": 0.597
+          }
+        ]
+      },
+      {
+        "video_id": "cat_laser_reentry",
+        "scenario": "Single cat entering right target zone, leaving >30 frames, and re-entering",
+        "zones_config": "data/evaluation/eval_zones_reentry.json",
+        "actual_appearances": 2,
+        "predicted_appearances": 1,
+        "count_error": -1,
+        "abs_count_error": 1,
+        "duplicate_counting_errors": 0,
+        "missed_appearances": 1,
+        "processing_fps": 27.02,
+        "breakdown": [
+          {
+            "zone_id": "zone_right_target",
+            "class": "cat",
+            "actual": 2,
+            "predicted": 1,
+            "diff": -1
+          }
+        ],
+        "predicted_events": [
+          {
+            "zone_id": "zone_right_target",
+            "class": "cat",
+            "track_id": 1,
+            "frame": 171,
+            "timestamp": "00:00:11.345",
+            "confidence": 0.913
+          }
+        ]
+      },
+      {
+        "video_id": "two_cats_crossing",
+        "scenario": "Two cats crossing paths with close interaction and partial occlusion",
+        "zones_config": "config/zones.json",
+        "actual_appearances": 2,
+        "predicted_appearances": 11,
+        "count_error": 9,
+        "abs_count_error": 9,
+        "duplicate_counting_errors": 9,
+        "missed_appearances": 0,
+        "processing_fps": 35.05,
+        "breakdown": [
+          {
+            "zone_id": "zone_left",
+            "class": "cat",
+            "actual": 1,
+            "predicted": 4,
+            "diff": 3
+          },
+          {
+            "zone_id": "zone_left",
+            "class": "dog",
+            "actual": 0,
+            "predicted": 1,
+            "diff": 1
+          },
+          {
+            "zone_id": "zone_right",
+            "class": "bird",
+            "actual": 0,
+            "predicted": 1,
+            "diff": 1
+          },
+          {
+            "zone_id": "zone_right",
+            "class": "cat",
+            "actual": 1,
+            "predicted": 4,
+            "diff": 3
+          },
+          {
+            "zone_id": "zone_right",
+            "class": "dog",
+            "actual": 0,
+            "predicted": 1,
+            "diff": 1
+          }
+        ],
+        "predicted_events": [
+          {
+            "zone_id": "zone_right",
+            "class": "cat",
+            "track_id": 2,
+            "frame": 5,
+            "timestamp": "00:00:00.228",
+            "confidence": 0.761
+          },
+          {
+            "zone_id": "zone_left",
+            "class": "dog",
+            "track_id": 1,
+            "frame": 11,
+            "timestamp": "00:00:00.570",
+            "confidence": 0.536
+          },
+          {
+            "zone_id": "zone_right",
+            "class": "dog",
+            "track_id": 1,
+            "frame": 25,
+            "timestamp": "00:00:01.368",
+            "confidence": 0.605
+          },
+          {
+            "zone_id": "zone_left",
+            "class": "cat",
+            "track_id": 4,
+            "frame": 45,
+            "timestamp": "00:00:02.509",
+            "confidence": 0.52
+          },
+          {
+            "zone_id": "zone_right",
+            "class": "cat",
+            "track_id": 4,
+            "frame": 58,
+            "timestamp": "00:00:03.250",
+            "confidence": 0.664
+          },
+          {
+            "zone_id": "zone_right",
+            "class": "bird",
+            "track_id": 4,
+            "frame": 86,
+            "timestamp": "00:00:04.846",
+            "confidence": 0.51
+          },
+          {
+            "zone_id": "zone_right",
+            "class": "cat",
+            "track_id": 4,
+            "frame": 95,
+            "timestamp": "00:00:05.359",
+            "confidence": 0.362
+          },
+          {
+            "zone_id": "zone_left",
+            "class": "cat",
+            "track_id": 4,
+            "frame": 137,
+            "timestamp": "00:00:07.754",
+            "confidence": 0.625
+          },
+          {
+            "zone_id": "zone_left",
+            "class": "cat",
+            "track_id": 4,
+            "frame": 174,
+            "timestamp": "00:00:09.863",
+            "confidence": 0.506
+          },
+          {
+            "zone_id": "zone_right",
+            "class": "cat",
+            "track_id": 12,
+            "frame": 198,
+            "timestamp": "00:00:11.231",
+            "confidence": 0.444
+          },
+          {
+            "zone_id": "zone_left",
+            "class": "cat",
+            "track_id": 4,
+            "frame": 213,
+            "timestamp": "00:00:12.087",
+            "confidence": 0.4
+          }
+        ]
+      },
+      {
+        "video_id": "no_animals_sample",
+        "scenario": "Negative control video with 0 target animals",
+        "zones_config": "config/zones.json",
+        "actual_appearances": 0,
+        "predicted_appearances": 0,
+        "count_error": 0,
+        "abs_count_error": 0,
+        "duplicate_counting_errors": 0,
+        "missed_appearances": 0,
+        "processing_fps": 19.2,
+        "breakdown": [],
+        "predicted_events": []
+      }
+    ],
+    "stress_videos": [
+      {
+        "video_id": "tokyo_dogs_multi",
+        "scenario": "Crowded multi-dog street walk (~10 dogs); used for FPS, stability, and detection throughput benchmark without sparse MOTA claim.",
+        "processed_frames": 136,
+        "source_fps": 15.0,
+        "tracking_fps": 27.38,
+        "zone_counting_fps": 22.35,
+        "unique_track_ids": 29,
+        "zone_events_emitted": 29,
+        "counts_by_class": {
+          "bird": 0,
+          "cat": 0,
+          "dog": 29,
+          "horse": 0,
+          "cow": 0
+        }
+      }
+    ]
+  },
+  "synthetic_zone_counting": {
+    "evaluation_type": "Synthetic Deterministic Logic Verification",
+    "scenarios": {
+      "stay_inside_counted_once": {
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      "brief_exit_grace_period": {
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      "sustained_exit_and_reentry": {
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      "track_id_switch_iou_suppression": {
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      "multi_zone_transition": {
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      }
+    },
+    "all_passed": true
+  },
+  "database_and_analytics": {
+    "evaluation_type": "Isolated SQLite & Analytics Verification",
+    "checks": {
+      "duplicate_events_ignored": true,
+      "foreign_keys_enforced": true,
+      "persistence_verified": true,
+      "total_appearances_exact": true,
+      "tie_handling_exact": true,
+      "time_block_boundaries_exact": true,
+      "zone_summary_exact": true,
+      "session_comparison_exact": true,
+      "windows_file_cleanup_zero_leak": true
+    },
+    "all_passed": true,
+    "class_counts": [
+      {
+        "animal_class": "cat",
+        "count": 2,
+        "percentage": 50.0
+      },
+      {
+        "animal_class": "dog",
+        "count": 2,
+        "percentage": 50.0
+      },
+      {
+        "animal_class": "bird",
+        "count": 0,
+        "percentage": 0.0
+      },
+      {
+        "animal_class": "cow",
+        "count": 0,
+        "percentage": 0.0
+      },
+      {
+        "animal_class": "horse",
+        "count": 0,
+        "percentage": 0.0
+      }
+    ],
+    "time_blocks": {
+      "Morning": 1,
+      "Afternoon": 1,
+      "Evening": 1,
+      "Night": 1
+    }
+  },
+  "predictive_walk_forward": {
+    "evaluation_type": "Chronological Walk-Forward Backtest (Synthetic Regimes)",
+    "min_train_sessions": 6,
+    "patterns": [
+      {
+        "pattern": "increasing",
+        "folds": 6,
+        "model_mae": 2.355,
+        "model_rmse": 2.8538,
+        "naive_last_mae": 1.0,
+        "naive_last_rmse": 1.0,
+        "naive_mean_mae": 4.75,
+        "naive_mean_rmse": 4.8261,
+        "beats_naive_mean_mae": true,
+        "sample_folds": [
+          {
+            "step": 10.0,
+            "actual": 11.0,
+            "predicted": 12.763,
+            "naive_last": 10.0
+          },
+          {
+            "step": 11.0,
+            "actual": 12.0,
+            "predicted": 12.758,
+            "naive_last": 11.0
+          },
+          {
+            "step": 12.0,
+            "actual": 13.0,
+            "predicted": 12.755,
+            "naive_last": 12.0
+          }
+        ]
+      },
+      {
+        "pattern": "decreasing",
+        "folds": 6,
+        "model_mae": 2.355,
+        "model_rmse": 2.8538,
+        "naive_last_mae": 1.0,
+        "naive_last_rmse": 1.0,
+        "naive_mean_mae": 4.75,
+        "naive_mean_rmse": 4.8261,
+        "beats_naive_mean_mae": true,
+        "sample_folds": [
+          {
+            "step": 10.0,
+            "actual": 5.0,
+            "predicted": 3.237,
+            "naive_last": 6.0
+          },
+          {
+            "step": 11.0,
+            "actual": 4.0,
+            "predicted": 3.242,
+            "naive_last": 5.0
+          },
+          {
+            "step": 12.0,
+            "actual": 3.0,
+            "predicted": 3.245,
+            "naive_last": 4.0
+          }
+        ]
+      },
+      {
+        "pattern": "stable",
+        "folds": 6,
+        "model_mae": 0.7197,
+        "model_rmse": 0.8499,
+        "naive_last_mae": 1.1667,
+        "naive_last_rmse": 1.354,
+        "naive_mean_mae": 0.7056,
+        "naive_mean_rmse": 0.8657,
+        "beats_naive_mean_mae": false,
+        "sample_folds": [
+          {
+            "step": 10.0,
+            "actual": 6.0,
+            "predicted": 5.929,
+            "naive_last": 6.0
+          },
+          {
+            "step": 11.0,
+            "actual": 7.0,
+            "predicted": 5.811,
+            "naive_last": 6.0
+          },
+          {
+            "step": 12.0,
+            "actual": 5.0,
+            "predicted": 5.826,
+            "naive_last": 7.0
+          }
+        ]
+      },
+      {
+        "pattern": "irregular",
+        "folds": 6,
+        "model_mae": 3.3403,
+        "model_rmse": 3.7342,
+        "naive_last_mae": 6.0,
+        "naive_last_rmse": 6.4291,
+        "naive_mean_mae": 3.3365,
+        "naive_mean_rmse": 3.8208,
+        "beats_naive_mean_mae": false,
+        "sample_folds": [
+          {
+            "step": 10.0,
+            "actual": 7.0,
+            "predicted": 6.535,
+            "naive_last": 5.0
+          },
+          {
+            "step": 11.0,
+            "actual": 2.0,
+            "predicted": 7.062,
+            "naive_last": 7.0
+          },
+          {
+            "step": 12.0,
+            "actual": 10.0,
+            "predicted": 6.774,
+            "naive_last": 2.0
+          }
+        ]
+      }
+    ]
+  },
+  "small_sample_zscore": {
+    "evaluation_type": "Small-Sample Z-Score & MAD=0 Behavior",
+    "z_threshold": 2.0,
+    "min_observations_required": 6,
+    "experimental_cutoff": 10,
+    "cases": [
+      {
+        "n": 4,
+        "samuelson_max_z": 1.5,
+        "raw_sample_z_of_spike": 1.5,
+        "is_sufficient": false,
+        "reliability_label": "Insufficient Data",
+        "baseline_mad": 0.0,
+        "flagged_count": 0,
+        "reason": "Insufficient observations for anomaly detection: found 4 recorded intervals (need >= 6 for |z| >= 2.00). Mathematical limit (Samuelson's inequality): for n = 4 observations, sample Z-scores (ddof=1) cannot exceed (n-1)/sqrt(n) = 1.50 < 2.00."
+      },
+      {
+        "n": 5,
+        "samuelson_max_z": 1.7889,
+        "raw_sample_z_of_spike": 1.7889,
+        "is_sufficient": false,
+        "reliability_label": "Insufficient Data",
+        "baseline_mad": 0.0,
+        "flagged_count": 0,
+        "reason": "Insufficient observations for anomaly detection: found 5 recorded intervals (need >= 6 for |z| >= 2.00). Mathematical limit (Samuelson's inequality): for n = 5 observations, sample Z-scores (ddof=1) cannot exceed (n-1)/sqrt(n) = 1.79 < 2.00."
+      },
+      {
+        "n": 6,
+        "samuelson_max_z": 2.0412,
+        "raw_sample_z_of_spike": 2.0412,
+        "is_sufficient": true,
+        "reliability_label": "Experimental Anomaly Baseline (6 intervals; < 10 observations)",
+        "baseline_mad": 0.0,
+        "flagged_count": 1,
+        "reason": "Anomaly detection completed using configured Z-score threshold."
+      },
+      {
+        "n": 8,
+        "samuelson_max_z": 2.4749,
+        "raw_sample_z_of_spike": 2.4749,
+        "is_sufficient": true,
+        "reliability_label": "Experimental Anomaly Baseline (8 intervals; < 10 observations)",
+        "baseline_mad": 0.0,
+        "flagged_count": 1,
+        "reason": "Anomaly detection completed using configured Z-score threshold."
+      },
+      {
+        "n": 12,
+        "samuelson_max_z": 3.1754,
+        "raw_sample_z_of_spike": 3.1754,
+        "is_sufficient": true,
+        "reliability_label": "Statistical Anomaly Baseline (12 intervals)",
+        "baseline_mad": 0.0,
+        "flagged_count": 1,
+        "reason": "Anomaly detection completed using configured Z-score threshold."
+      }
+    ]
+  }
+}

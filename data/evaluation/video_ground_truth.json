@@ -1,0 +1,167 @@
+{
+  "description": "Manually verified Phase 8 ground-truth keyframes and zone-entry events.",
+  "verification_method": "Human visual inspection of coordinate-grid keyframes and transition strips (every 5 frames around crossings).",
+  "videos": [
+    {
+      "id": "multi_animals_sample",
+      "video_path": "data/videos/multi_animals_sample.mp4",
+      "zones_config": "config/zones.json",
+      "width": 960,
+      "height": 420,
+      "total_frames": 45,
+      "fps": 15.0,
+      "scenario": "Multiple animal classes across dual zones",
+      "keyframes": {
+        "0": [
+          {"gt_id": 1, "class": "dog", "bbox": [105, 130, 238, 395]},
+          {"gt_id": 2, "class": "cat", "bbox": [540, 40, 825, 405]},
+          {"gt_id": 3, "class": "cat", "bbox": [840, 20, 960, 295]}
+        ],
+        "11": [
+          {"gt_id": 1, "class": "dog", "bbox": [80, 130, 215, 395]},
+          {"gt_id": 2, "class": "cat", "bbox": [515, 40, 800, 405]},
+          {"gt_id": 3, "class": "cat", "bbox": [815, 20, 960, 295]}
+        ],
+        "22": [
+          {"gt_id": 1, "class": "dog", "bbox": [52, 130, 185, 395]},
+          {"gt_id": 2, "class": "cat", "bbox": [490, 40, 775, 405]},
+          {"gt_id": 3, "class": "cat", "bbox": [790, 20, 960, 295]}
+        ],
+        "33": [
+          {"gt_id": 1, "class": "dog", "bbox": [25, 130, 160, 395]},
+          {"gt_id": 2, "class": "cat", "bbox": [462, 40, 750, 405]},
+          {"gt_id": 3, "class": "cat", "bbox": [765, 20, 960, 295]}
+        ],
+        "44": [
+          {"gt_id": 1, "class": "dog", "bbox": [0, 130, 135, 395]},
+          {"gt_id": 2, "class": "cat", "bbox": [435, 40, 725, 405]},
+          {"gt_id": 3, "class": "cat", "bbox": [740, 20, 960, 295]}
+        ]
+      },
+      "expected_zone_entries": [
+        {"zone_id": "zone_left", "class": "dog", "gt_id": 1, "approx_frame": 1},
+        {"zone_id": "zone_right", "class": "cat", "gt_id": 2, "approx_frame": 1},
+        {"zone_id": "zone_right", "class": "cat", "gt_id": 3, "approx_frame": 1}
+      ]
+    },
+    {
+      "id": "cat_laser_reentry",
+      "video_path": "data/evaluation/videos/cat_laser_reentry.mp4",
+      "zones_config": "data/evaluation/eval_zones_reentry.json",
+      "width": 960,
+      "height": 540,
+      "total_frames": 210,
+      "fps": 14.98,
+      "scenario": "Single cat entering right target zone, leaving >30 frames, and re-entering",
+      "keyframes": {
+        "0": [{"gt_id": 1, "class": "cat", "bbox": [330, 240, 485, 535]}],
+        "20": [{"gt_id": 1, "class": "cat", "bbox": [335, 220, 485, 535]}],
+        "40": [{"gt_id": 1, "class": "cat", "bbox": [320, 250, 495, 535]}],
+        "60": [{"gt_id": 1, "class": "cat", "bbox": [335, 240, 490, 535]}],
+        "80": [{"gt_id": 1, "class": "cat", "bbox": [395, 260, 635, 535]}],
+        "100": [{"gt_id": 1, "class": "cat", "bbox": [465, 255, 605, 535]}],
+        "120": [{"gt_id": 1, "class": "cat", "bbox": [435, 235, 575, 535]}],
+        "140": [{"gt_id": 1, "class": "cat", "bbox": [435, 245, 580, 535]}],
+        "160": [{"gt_id": 1, "class": "cat", "bbox": [450, 215, 575, 535]}],
+        "180": [{"gt_id": 1, "class": "cat", "bbox": [455, 280, 665, 535]}],
+        "200": [{"gt_id": 1, "class": "cat", "bbox": [390, 195, 565, 535]}]
+      },
+      "expected_zone_entries": [
+        {"zone_id": "zone_right_target", "class": "cat", "gt_id": 1, "approx_frame": 82, "note": "Initial entry into right target zone"},
+        {"zone_id": "zone_right_target", "class": "cat", "gt_id": 1, "approx_frame": 172, "note": "Re-entry after >40-frame exit"}
+      ]
+    },
+    {
+      "id": "two_cats_crossing",
+      "video_path": "data/evaluation/videos/two_cats_crossing.mp4",
+      "zones_config": "config/zones.json",
+      "width": 640,
+      "height": 480,
+      "total_frames": 220,
+      "fps": 17.54,
+      "scenario": "Two cats crossing paths with close interaction and partial occlusion",
+      "keyframes": {
+        "0": [
+          {"gt_id": 1, "class": "cat", "bbox": [185, 310, 415, 480]},
+          {"gt_id": 2, "class": "cat", "bbox": [210, 0, 575, 275]}
+        ],
+        "20": [
+          {"gt_id": 1, "class": "cat", "bbox": [190, 300, 415, 480]},
+          {"gt_id": 2, "class": "cat", "bbox": [205, 10, 585, 275]}
+        ],
+        "40": [
+          {"gt_id": 1, "class": "cat", "bbox": [120, 15, 425, 345]},
+          {"gt_id": 2, "class": "cat", "bbox": [245, 0, 640, 240]}
+        ],
+        "60": [
+          {"gt_id": 1, "class": "cat", "bbox": [180, 105, 485, 470]},
+          {"gt_id": 2, "class": "cat", "bbox": [250, 0, 640, 245]}
+        ],
+        "80": [
+          {"gt_id": 1, "class": "cat", "bbox": [170, 95, 495, 460]},
+          {"gt_id": 2, "class": "cat", "bbox": [260, 0, 640, 250]}
+        ],
+        "100": [
+          {"gt_id": 1, "class": "cat", "bbox": [65, 115, 330, 435]},
+          {"gt_id": 2, "class": "cat", "bbox": [270, 0, 640, 245]}
+        ],
+        "119": [
+          {"gt_id": 1, "class": "cat", "bbox": [160, 195, 370, 465]},
+          {"gt_id": 2, "class": "cat", "bbox": [195, 65, 615, 360]}
+        ],
+        "139": [
+          {"gt_id": 1, "class": "cat", "bbox": [110, 215, 375, 455]},
+          {"gt_id": 2, "class": "cat", "bbox": [195, 45, 640, 265]}
+        ],
+        "159": [
+          {"gt_id": 1, "class": "cat", "bbox": [75, 245, 365, 450]},
+          {"gt_id": 2, "class": "cat", "bbox": [215, 20, 640, 250]}
+        ],
+        "179": [
+          {"gt_id": 1, "class": "cat", "bbox": [155, 255, 385, 475]},
+          {"gt_id": 2, "class": "cat", "bbox": [185, 15, 640, 265]}
+        ],
+        "199": [
+          {"gt_id": 1, "class": "cat", "bbox": [85, 245, 365, 475]},
+          {"gt_id": 2, "class": "cat", "bbox": [200, 60, 620, 315]}
+        ],
+        "219": [
+          {"gt_id": 1, "class": "cat", "bbox": [60, 265, 365, 480]},
+          {"gt_id": 2, "class": "cat", "bbox": [210, 85, 635, 345]}
+        ]
+      },
+      "expected_zone_entries": [
+        {"zone_id": "zone_left", "class": "cat", "gt_id": 1, "approx_frame": 1, "note": "White-brown cat starts on left, moves across right border, returns left"},
+        {"zone_id": "zone_right", "class": "cat", "gt_id": 2, "approx_frame": 1, "note": "Orange tabby remains primarily in right zone"}
+      ]
+    },
+    {
+      "id": "no_animals_sample",
+      "video_path": "data/videos/no_animals_sample.mp4",
+      "zones_config": "config/zones.json",
+      "width": 810,
+      "height": 600,
+      "total_frames": 30,
+      "fps": 15.0,
+      "scenario": "Negative control video with 0 target animals",
+      "keyframes": {
+        "0": [],
+        "15": [],
+        "29": []
+      },
+      "expected_zone_entries": []
+    }
+  ],
+  "stress_videos": [
+    {
+      "id": "tokyo_dogs_multi",
+      "video_path": "data/evaluation/videos/tokyo_dogs_multi.mp4",
+      "zones_config": "config/zones.json",
+      "width": 960,
+      "height": 540,
+      "total_frames": 136,
+      "fps": 15.0,
+      "scenario": "Crowded multi-dog street walk (~10 dogs); used for FPS, stability, and detection throughput benchmark without sparse MOTA claim."
+    }
+  ]
+}

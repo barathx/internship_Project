@@ -1,0 +1,35 @@
+{
+  "description": "Configurable polygon monitoring zones for Phase 3 animal appearance counting.",
+  "anchor": "center",
+  "counting_rules": {
+    "min_entry_frames": 2,
+    "exit_grace_frames": 5,
+    "iou_suppression_threshold": 0.45
+  },
+  "zones": [
+    {
+      "zone_id": "zone_left",
+      "name": "Left Monitoring Zone",
+      "normalized": true,
+      "color_bgr": [255, 180, 0],
+      "polygon": [
+        [0.02, 0.08],
+        [0.47, 0.08],
+        [0.47, 0.96],
+        [0.02, 0.96]
+      ]
+    },
+    {
+      "zone_id": "zone_right",
+      "name": "Right Monitoring Zone",
+      "normalized": true,
+      "color_bgr": [80, 200, 120],
+      "polygon": [
+        [0.51, 0.08],
+        [0.98, 0.08],
+        [0.98, 0.96],
+        [0.51, 0.96]
+      ]
+    }
+  ]
+}

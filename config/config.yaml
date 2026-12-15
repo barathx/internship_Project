@@ -1,0 +1,41 @@
+# Animal Detection and Activity Monitoring System - Central Configuration
+
+project:
+  name: "Animal Detection and Activity Monitoring System"
+  version: "0.1.0"
+  phase: 0
+
+model:
+  name: "yolo26n.pt"
+  fallback_name: "yolo11n.pt"
+  weights_path: "models/yolo26n.pt"
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+  # "auto" selects CUDA GPU if available, otherwise falls back to CPU
+  device: "auto"
+
+# Five selected animal classes from the COCO dataset (80 classes)
+target_classes:
+  bird: 14
+  cat: 15
+  dog: 16
+  horse: 17
+  cow: 19
+
+paths:
+  images_dir: "data/images"
+  videos_dir: "data/videos"
+  outputs_dir: "data/outputs"
+  models_dir: "models"
+  database_dir: "database"
+
+# Configured in later phases (kept here as documented defaults)
+tracking:
+  tracker_config: "bytetrack.yaml"
+
+database:
+  sqlite_path: "data/animal_monitoring.db"
+
+analytics:
+  rolling_window_minutes: 15
+  anomaly_z_threshold: 2.0

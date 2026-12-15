@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and build artifacts
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets and environment variables
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Model weights (downloaded automatically by setup/runtime)
+models/*.pt
+!models/.gitkeep
+.ultralytics/
+
+# Generated outputs, logs, and local databases
+runs/
+*.log
+data/outputs/*
+!data/outputs/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+data/*.db
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+

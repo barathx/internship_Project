@@ -1,0 +1,59 @@
+{
+  "description": "Manually verified Phase 8 ground-truth bounding boxes [x1, y1, x2, y2] in pixel coordinates.",
+  "verification_method": "Human visual inspection against pixel coordinate grids (never generated from YOLO predictions).",
+  "images": [
+    {
+      "image_path": "data/images/dog_sample.jpg",
+      "width": 768,
+      "height": 576,
+      "annotations": [
+        {"class": "dog", "bbox": [130, 220, 310, 540]}
+      ]
+    },
+    {
+      "image_path": "data/images/cats_sample.jpg",
+      "width": 640,
+      "height": 480,
+      "annotations": [
+        {"class": "cat", "bbox": [15, 55, 315, 472]},
+        {"class": "cat", "bbox": [345, 25, 640, 370]}
+      ]
+    },
+    {
+      "image_path": "data/images/cat_bird_sample.jpg",
+      "width": 640,
+      "height": 360,
+      "annotations": [
+        {"class": "cat", "bbox": [0, 0, 505, 240]},
+        {"class": "bird", "bbox": [278, 100, 508, 342]}
+      ]
+    },
+    {
+      "image_path": "data/images/horses_sample.jpg",
+      "width": 773,
+      "height": 512,
+      "annotations": [
+        {"class": "horse", "bbox": [0, 186, 155, 348]},
+        {"class": "horse", "bbox": [0, 192, 315, 408]},
+        {"class": "horse", "bbox": [225, 196, 416, 362]},
+        {"class": "horse", "bbox": [350, 208, 456, 325]},
+        {"class": "horse", "bbox": [435, 212, 596, 348]}
+      ]
+    },
+    {
+      "image_path": "data/images/no_animals.jpg",
+      "width": 810,
+      "height": 1080,
+      "annotations": []
+    },
+    {
+      "image_path": "data/evaluation/images/cows_eval.jpg",
+      "width": 3500,
+      "height": 2333,
+      "annotations": [
+        {"class": "cow", "bbox": [600, 1325, 1440, 1880]},
+        {"class": "cow", "bbox": [1830, 1345, 2480, 1685]}
+      ]
+    }
+  ]
+}
